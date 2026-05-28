@@ -1,0 +1,187 @@
+body{
+    background-color: rgb(230, 230, 230);
+}
+*{
+    font-family: times new roman,Arial, sans-serif;
+}
+#navbar{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    border-radius: 10px;
+    height : 30px;
+    align-items:center;
+     margin-right: 250px;
+    margin-left: 250px;
+}
+
+#name{
+    margin-right: 450px;
+      white-space: nowrap;
+}
+
+#nav-links{
+    display: flex;
+    gap: 120px;
+    margin-right: 100px;
+}
+
+.links{
+    color: grey;
+    text-decoration: none;
+}
+
+.hero{
+    background-color: rgb(60, 52, 137);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-right: 250px;
+    margin-left: 250px;
+}
+
+#img{
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    border: 2px solid white;
+
+    margin: auto;
+}
+
+#img img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+#greeting{
+    padding: 5px;
+    color: white;
+}
+
+#profile{
+    padding: 5px;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+#button{
+    padding: 5px;
+}
+
+#btn{
+    background-color: rgb(83, 79, 189);
+    border-radius: 7px;
+    height: 30px;
+    color: white;
+    border: none;
+}
+
+.about{
+    background-color: white;
+    padding: 15px;
+     margin-top: 20px;
+     border-radius: 10px;
+      margin-right: 250px;
+    margin-left: 250px;
+}
+
+
+
+.line{
+    width: 50px;
+    height: 4px;
+
+    background-color: rgb(83, 74, 183);
+
+    border: none;
+
+    border-radius: 10px;
+
+    margin-left: 0;
+}
+
+.btn1{
+    background-color: rgb(224, 223, 242);
+    border-radius: 7px;
+    height: 25px;
+    color: rgb(58, 52, 153);
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+#one{
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+.contact{
+    background-color: white;
+    padding: 15px;
+     margin-top: 20px;
+     border-radius: 10px;
+      margin-right: 250px;
+    margin-left: 250px;
+    text-align: center;
+}
+
+.btn2{
+    background-color: rgb(224, 223, 242);
+    border-radius: 7px;
+    height: 35px;
+    width: 100px;
+    color: rgb(255,255,255);
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+#i1{
+    background-color: rgb(44, 44, 42);
+}
+
+#i2{
+    background-color:rgb(24, 95, 165);
+}
+
+#i3{
+    background-color: rgb(83, 74, 183);
+}
+
+.copyright{
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgb(40, 40, 38);
+    padding: 15px;
+     margin-top: 20px;
+     border-radius: 10px;
+      margin-right: 250px;
+    margin-left: 250px;
+    color: rgba(255, 255, 255,0.5);
+}
